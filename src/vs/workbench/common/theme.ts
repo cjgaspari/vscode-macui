@@ -431,6 +431,13 @@ export const ACTIVITY_BAR_ACTIVE_FOCUS_BORDER = registerColor('activityBar.activ
 
 export const ACTIVITY_BAR_ACTIVE_BACKGROUND = registerColor('activityBar.activeBackground', null, localize('activityBarActiveBackground', "Activity bar background color for the active item. The activity bar is showing on the far left or right and allows to switch between views of the side bar."));
 
+export const ACTIVITY_BAR_PILL_BACKGROUND = registerColor('activityBar.pillBackground', {
+	dark: transparent(Color.white, 0.1),
+	light: transparent(Color.black, 0.08),
+	hcDark: transparent(Color.white, 0.1),
+	hcLight: transparent(Color.black, 0.08),
+}, localize('activityBarPillBackground', "Background color for the rounded pill container in the activity bar that groups the view container icons."));
+
 export const ACTIVITY_BAR_DRAG_AND_DROP_BORDER = registerColor('activityBar.dropBorder', {
 	dark: ACTIVITY_BAR_FOREGROUND,
 	light: ACTIVITY_BAR_FOREGROUND,
